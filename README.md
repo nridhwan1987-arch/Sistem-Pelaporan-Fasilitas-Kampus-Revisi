@@ -6,7 +6,7 @@ Proyek akhir mata kuliah Pemrograman Web (Interaksi Manusia dan Komputer).
 
 Dibuat oleh: nridhwan1987-arch
 
-Demo: https://nridhwan1987-arch.github.io/sistem-pelaporan-fasilitas-kampus/
+Demo: https://nridhwan1987-arch.github.io/Sistem-Pelaporan-Fasilitas-Kampus-Revisi/
 
 ## Fitur
 
